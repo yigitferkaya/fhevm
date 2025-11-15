@@ -1,12 +1,12 @@
-name: Setup Cuda
-description: Setup Cuda on Hyperstack or GitHub instance
+name: Setup CUDA
+description: Setup CUDA on Hyperstack or GitHub Actions runner
 
 inputs:
   cuda-version:
-    description: Version of Cuda to use
+    description: Version of CUDA to use
     required: true
   github-instance:
-    description: Instance is hosted on GitHub
+    description: Instance is hosted on GitHub Actions
     default: 'false'
 
 runs:
